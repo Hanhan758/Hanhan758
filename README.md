@@ -6,15 +6,29 @@
 
 > I build TALOS to help people find the sources behind their notes and pick up work with AI where they left off.
 
+## 开源协作 / Open source
+
+### Magpie · 第 0853 号贡献者「供应商外交官」
+
+<a href="https://raw.githubusercontent.com/Hanhan758/Hanhan758/main/assets/cards/magpie-0853.webp"><img src="assets/cards/magpie-0853.webp" alt="Magpie 官方贡献者金属卡，No. 0853，Hanhan758，供应商外交官" width="720"></a>
+
+我的 GLM Coding Pro 套餐还在有效期内，Magpie 却显示「没有套餐」。我查到 ZCode 3.15 更改了套餐密钥的存放位置，把线索反馈给维护者 @yetone。修复发布后，我在 Magpie v0.1.1234 上复测，确认 5 小时额度和每周额度都恢复显示。[我的官方贡献卡](https://usemagpie.ai/c/hanhan758?lang=zh) · [排查与复测记录 #2130](https://github.com/yetone/magpie/issues/2130)
+
 ## 精选项目 / Selected projects
 
+两张 TALOS 金属卡取自 2026 年 12 月 2 日的立项卡组，卡面保留了当时的项目状态。点击卡面可查看 4K 原图。
+
 ### TALOS 超级大脑 · 在 Mac 上试用资料库
+
+<a href="https://raw.githubusercontent.com/Hanhan758/Hanhan758/main/assets/cards/talos-superbrain-0002.webp"><img src="assets/cards/talos-superbrain-0002.webp" alt="TALOS 超级大脑框架，No. 0002 黑金项目卡" width="720"></a>
 
 可以从空白库开始，也可以把已有的 Obsidian 库或 Markdown 文件夹复制到新库。第一次试用，建议先在一篇笔记里写下一个独特的词，更新本地索引，再搜索这个词、点回原文。建库和本地检索都可以在没有模型 API 密钥的情况下使用。
 
 目前公开的是 **candidate.22 八插件测试版**。新建、接入和迁移已用测试资料验证，八插件版在 Obsidian 里的界面和新用户从安装到使用的完整流程仍待验证。[安装与首次使用说明](https://github.com/Hanhan758/talos-superbrain-releases) · [测试包与校验文件](https://github.com/Hanhan758/talos-superbrain-releases/releases/tag/v0.4.0-candidate.22-dist.1)
 
 ### TALOS for Obsidian · 给已有笔记库加一个工作台
+
+<a href="https://raw.githubusercontent.com/Hanhan758/Hanhan758/main/assets/cards/talos-plugin-0036.webp"><img src="assets/cards/talos-plugin-0036.webp" alt="TALOS Plugin，No. 0036 金色项目卡" width="720"></a>
 
 在 Obsidian 桌面端查看待整理的资料、项目和任务，也可以从同一个工作台进入 AI 对话和「屈原」语音助手。**v0.4.22** 提供 macOS 和 Windows 安装包，源码按个人非商业许可开放。[插件与界面预览](https://github.com/WAINAO-Haaper/talos-plugin) · [下载安装包](https://github.com/WAINAO-Haaper/talos-plugin/releases/latest)
 
