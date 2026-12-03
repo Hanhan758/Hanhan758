@@ -42,6 +42,8 @@
 
 ## 技术与交流 / Toolbox & contact
 
+邮箱：[han747266@gmail.com](mailto:han747266@gmail.com) · 微信：`wadeonly`
+
 常用工具：Obsidian · Markdown · Python · JavaScript · HTML · CSS
 
 公众号「外脑玩家」。如果你也在用自己的资料和 AI 协作，欢迎带一个具体例子来聊：你当时想找什么、手头有什么资料、在哪一步卡住了？[项目讨论](https://github.com/Hanhan758/talos-framework/issues)
