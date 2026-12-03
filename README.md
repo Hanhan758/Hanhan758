@@ -6,6 +6,10 @@
 
 > I build TALOS to help people find the sources behind their notes and pick up work with AI where they left off.
 
+## 2026 GitHub 年度回顾 / GitHub Wrapped
+
+[![Hanhan758 的 GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=Hanhan758&theme=3)](https://git-wrapped.com/profiles/Hanhan758?theme=3)
+
 ## 开源协作 / Open source
 
 ### Magpie · 第 0853 号贡献者「供应商外交官」
@@ -35,10 +39,6 @@
 ### TALOS Framework · 从一份模板了解方法
 
 如果想先看看 TALOS 怎样组织上下文，可以打开基础模板，看看个人偏好、当前目标和项目笔记分别放在哪里。v0.5 中文文稿解释了背后的设计，以及哪些决定应当由人来做。[基础模板](https://github.com/Hanhan758/talos-framework/tree/main/template/minimal-talos) · [v0.5 中文文稿](https://github.com/Hanhan758/talos-framework/blob/main/whitepaper/TALOS_Manifesto_v0.5.md) · [框架仓库](https://github.com/Hanhan758/talos-framework)
-
-## 2026 GitHub 年度回顾 / GitHub Wrapped
-
-[![Hanhan758 的 GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=Hanhan758&theme=3)](https://git-wrapped.com/profiles/Hanhan758?theme=3)
 
 ## 技术与交流 / Toolbox & contact
 
