@@ -40,9 +40,9 @@
 
 如果想先看看 TALOS 怎样组织上下文，可以打开基础模板，看看个人偏好、当前目标和项目笔记分别放在哪里。v0.5 中文文稿解释了背后的设计，以及哪些决定应当由人来做。[基础模板](https://github.com/Hanhan758/talos-framework/tree/main/template/minimal-talos) · [v0.5 中文文稿](https://github.com/Hanhan758/talos-framework/blob/main/whitepaper/TALOS_Manifesto_v0.5.md) · [框架仓库](https://github.com/Hanhan758/talos-framework)
 
-### TALOS Antigravity 桌面工作台 · 在 Mac 上切换界面语言和主题
+### TALOS Antigravity 桌面工作台 · 在 Mac 和 Windows 上切换界面语言和主题
 
-在 Mac 上安装官方 Google Antigravity 后，可以用这个非官方启动器切换中英文界面和工作台主题，也能在对话区查看上下文用量。[工作台截图与安装说明](https://github.com/Hanhan758/talos-antigravity-workbench)
+在 Mac 或 Windows 上安装官方 Google Antigravity 后，可以用这个非官方启动器切换中英文界面和工作台主题，也能在对话区查看上下文用量。[工作台截图与安装说明](https://github.com/Hanhan758/talos-antigravity-workbench)
 
 ### ArchPilot · 学会看懂 AI 的架构方案
 
