@@ -10,6 +10,18 @@
 
 [![Hanhan758 的 GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=Hanhan758&theme=3)](https://git-wrapped.com/profiles/Hanhan758?theme=3)
 
+## 外脑玩家 / Haaper 星链实验室 · Starlink Lab
+
+2026 年 12 月起，我把正在推进的个人数据底座与 AI 工程项目开放出来，发起 **「外脑玩家 / Haaper 星链实验室」**——跟着真人一起做真项目，把方案讨论、真机实测与阶段成果公开沉淀，并通过三轨贡献墙（核心构建者 / 质量守门员 / 共建传播者）记录每一位参与者的贡献。[在线门户与贡献墙](https://hanhan758.github.io/haaper-starlink-portal/) · [门户源码](https://github.com/Hanhan758/haaper-starlink-portal)
+
+### TalosBrain v1 · 个人第二外脑基础开源包（第一枪）
+
+面向零基础用户与知识工作者的 MIT 基础开源包，包含 4+1 极简空白 Obsidian 外脑模板、10 分钟上手指南（`START-HERE.md`）、跨 AI 通用协作协议与提示词（覆盖 Claude Code / Codex / Cursor 与豆包、DeepSeek 等网页 AI），以及 macOS / Windows 通用零依赖初始化脚本。采用分步解锁式开源：社区累计满 20 份真机实测打卡（`starlink:unlock`）后，开源高阶自动化插件与跨宿主 Skill 套件。[开源仓库与上手指南](https://github.com/Hanhan758/talosbrain) · [提交实测打卡](https://github.com/Hanhan758/talosbrain/issues/new/choose)
+
+- **卫星 01 · TalosBrain（现已开源）**：个人第二外脑基础包，10 分钟跑通「建库 → 写笔记 → 检索」最小闭环；
+- **卫星 02 · MCP Lab（随后接力）**：全开源 MCP 标准协议跨宿主兼容测试套件与基准报告；
+- **卫星 03 · TALOS GEB（内测筹备）**：基于 Rust + Tauri v2 的多终端智能体统一调度桌面。
+
 ## 开源协作 / Open source
 
 ### Magpie · 第 0853 号贡献者「供应商外交官」
