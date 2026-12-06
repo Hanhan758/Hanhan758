@@ -40,6 +40,10 @@
 
 如果想先看看 TALOS 怎样组织上下文，可以打开基础模板，看看个人偏好、当前目标和项目笔记分别放在哪里。v0.5 中文文稿解释了背后的设计，以及哪些决定应当由人来做。[基础模板](https://github.com/Hanhan758/talos-framework/tree/main/template/minimal-talos) · [v0.5 中文文稿](https://github.com/Hanhan758/talos-framework/blob/main/whitepaper/TALOS_Manifesto_v0.5.md) · [框架仓库](https://github.com/Hanhan758/talos-framework)
 
+### TALOS Orbit · 给 Apple Silicon Mac 做的 AI 时代系统管家
+
+用 AI 和多语言工具开发一段时间后，Cursor、Claude、Codex、Antigravity、Xcode 和各类包管理器的缓存会分散吃掉几十 GB 空间，但它们又和本地模型权重、记忆库、对话历史混在一起，不敢随便交给黑箱清理工具。**v2.2.1** 用 SwiftUI + Rust 单二进制原生引擎实现（约 8.2 MB），提供空间气泡清理、AI 资产全景体检、孤立残留扫描、磁盘旭日轮盘、代码仓构建产物雷达、本地开发/Agent 端口雷达与 `orbit` 终端 CLI；所有清理都走硬编码 AI 资产黑名单、HMAC 签名计划和系统废纸篓可恢复，支持 Homebrew 一行安装，源码按个人非商业许可开放。[项目与实机截图](https://github.com/Hanhan758/talos-orbit) · [下载 v2.2.1](https://github.com/Hanhan758/talos-orbit/releases/latest)
+
 ### TALOS Antigravity 桌面工作台 · 在 Mac 和 Windows 上切换界面语言和主题
 
 在 Mac 或 Windows 上安装官方 Google Antigravity 后，可以用这个非官方启动器切换中英文界面和工作台主题，也能在对话区查看上下文用量。[工作台截图与安装说明](https://github.com/Hanhan758/talos-antigravity-workbench)
@@ -52,6 +56,6 @@
 
 邮箱：[han747266@gmail.com](mailto:han747266@gmail.com) · 微信：`wadeonly`
 
-常用工具：Obsidian · Markdown · Python · JavaScript · HTML · CSS
+常用工具：Obsidian · Markdown · Swift · Rust · Python · JavaScript · HTML · CSS
 
 公众号「外脑玩家」。如果你也在用自己的资料和 AI 协作，欢迎带一个具体例子来聊：你当时想找什么、手头有什么资料、在哪一步卡住了？[项目讨论](https://github.com/Hanhan758/talos-framework/issues)
