@@ -16,7 +16,7 @@
 
 ### TalosBrain · 个人第二外脑全量通用部署包（主线旗舰 · v1.2.0）
 
-一行命令在 **macOS / Windows / Linux** 搭出完整的本地个人第二外脑：8 大标准目录 + 11 套知识模板 + 4 大仿生引擎器官 + 10 大统一命令与本地 MCP + 跨 AI 适配层（Claude Code / Codex / Cursor / Antigravity）+ 预编译 Obsidian 驾驶舱插件，支持原地无损升级。[开源仓库与上手指南](https://github.com/Hanhan758/talosbrain) · [提交实测打卡](https://github.com/Hanhan758/talosbrain/issues/new/choose)
+一行命令在 **macOS / Windows / Linux** 搭出完整的本地个人第二外脑：8 大标准目录 + 11 套知识模板 + 4 大仿生引擎器官 + 10 大统一命令与本地 MCP + 跨 AI 适配层（Claude Code / Codex / Cursor / Antigravity）+ 预编译 Obsidian 驾驶舱插件，支持原地无损升级；同时合入本地前置端云异构双脑参考架构（`docs/sovereign-dual-brain/`）。[开源仓库与上手指南](https://github.com/Hanhan758/talosbrain) · [主权双脑架构 RFC](https://github.com/Hanhan758/talosbrain/tree/main/docs/sovereign-dual-brain) · [提交实测打卡](https://github.com/Hanhan758/talosbrain/issues/new/choose)
 
 ```bash
 # macOS / Linux
@@ -50,7 +50,7 @@ irm https://raw.githubusercontent.com/Hanhan758/talosbrain/main/install.ps1 | ie
 
 可以从空白库开始，也可以把已有的 Obsidian 库或 Markdown 文件夹复制到新库。第一次试用，建议先在一篇笔记里写下一个独特的词，更新本地索引，再搜索这个词、点回原文。建库和本地检索都可以在没有模型 API 密钥的情况下使用。
 
-目前公开的是 **candidate.22 八插件测试版**。新建、接入和迁移已用测试资料验证，八插件版在 Obsidian 里的界面和新用户从安装到使用的完整流程仍待验证。[安装与首次使用说明](https://github.com/Hanhan758/talos-superbrain-releases) · [测试包与校验文件](https://github.com/Hanhan758/talos-superbrain-releases/releases/tag/v0.4.0-candidate.22-dist.1)
+早期 `candidate.22` 八插件测试包（原 `talos-superbrain-releases`，已归档）现已正式演进为全平台通用部署包 **TalosBrain v1.2.0**，支持 macOS、Windows 与 Linux 一行命令部署与原地无损升级。[前往 TalosBrain 主仓库](https://github.com/Hanhan758/talosbrain) · [下载最新全量包](https://github.com/Hanhan758/talosbrain/releases/latest)
 
 ### TALOS for Obsidian · 给已有笔记库加一个工作台
 
@@ -60,11 +60,11 @@ irm https://raw.githubusercontent.com/Hanhan758/talosbrain/main/install.ps1 | ie
 
 ### TALOS Framework · 从一份模板了解方法
 
-如果想先看看 TALOS 怎样组织上下文，可以打开基础模板，看看个人偏好、当前目标和项目笔记分别放在哪里。v0.5 中文文稿解释了背后的设计，以及哪些决定应当由人来做。[基础模板](https://github.com/Hanhan758/talos-framework/tree/main/template/minimal-talos) · [v0.5 中文文稿](https://github.com/Hanhan758/talos-framework/blob/main/whitepaper/TALOS_Manifesto_v0.5.md) · [框架仓库](https://github.com/Hanhan758/talos-framework)
+如果想先看看 TALOS 怎样组织上下文，可以打开基础模板，看看个人偏好、当前目标和项目笔记分别放在哪里。仓库统一收录了 Agent OS 核心宣言与系统关系图、v0.5 中文文稿，解释了背后的设计以及哪些决定应当由人来做。[基础模板](https://github.com/Hanhan758/talos-framework/tree/main/template/minimal-talos) · [Agent OS 理念](https://github.com/Hanhan758/talos-framework/blob/main/docs/agent-os/manifesto.md) · [v0.5 中文文稿](https://github.com/Hanhan758/talos-framework/blob/main/whitepaper/TALOS_Manifesto_v0.5.md) · [框架仓库](https://github.com/Hanhan758/talos-framework)
 
 ### TALOS Orbit · 给 Apple Silicon Mac 做的 AI 时代系统管家
 
-用 AI 和多语言工具开发一段时间后，Cursor、Claude、Codex、Antigravity、Xcode 和各类包管理器的缓存会分散吃掉几十 GB 空间，但它们又和本地模型权重、记忆库、对话历史混在一起，不敢随便交给黑箱清理工具。**v2.2.1** 用 SwiftUI + Rust 单二进制原生引擎实现（约 8.2 MB），提供空间气泡清理、AI 资产全景体检、孤立残留扫描、磁盘旭日轮盘、代码仓构建产物雷达、本地开发/Agent 端口雷达与 `orbit` 终端 CLI；所有清理都走硬编码 AI 资产黑名单、HMAC 签名计划和系统废纸篓可恢复，支持 Homebrew 一行安装，源码按个人非商业许可开放。[项目与实机截图](https://github.com/Hanhan758/talos-orbit) · [下载 v2.2.1](https://github.com/Hanhan758/talos-orbit/releases/latest)
+用 AI 和多语言工具开发一段时间后，Cursor、Claude、Codex、Antigravity、Xcode 和各类包管理器的缓存会分散吃掉几十 GB 空间，但它们又和本地模型权重、记忆库、对话历史混在一起，不敢随便交给黑箱清理工具。**v2.5.1** 用 SwiftUI + Rust 单二进制原生引擎实现（约 6.1 MB，零 Python/Bash/Go 运行时依赖），提供空间气泡清理、AI 资产全景体检、孤立残留扫描、磁盘旭日轮盘、代码仓构建产物雷达、本地开发/Agent 端口雷达与 `orbit` 终端 CLI；所有清理都走硬编码 AI 资产黑名单、HMAC 签名计划和系统废纸篓可恢复，支持 Homebrew 一行安装，源码按个人非商业许可开放。[项目与实机截图](https://github.com/Hanhan758/talos-orbit) · [下载 v2.5.1](https://github.com/Hanhan758/talos-orbit/releases/latest)
 
 ### TALOS Antigravity 桌面工作台 · 在 Mac 和 Windows 上切换界面语言和主题
 
@@ -73,6 +73,14 @@ irm https://raw.githubusercontent.com/Hanhan758/talosbrain/main/install.ps1 | ie
 ### ArchPilot · 学会看懂 AI 的架构方案
 
 这是一门面向零基础读者的独立六周课程。你可以跟着 TALOS-Lite 教学示例练习审阅 AI 提交的方案，再用配套清单检查自己的项目。[在线课程](https://hanhan758.github.io/arch-pilot/) · [课程仓库](https://github.com/Hanhan758/arch-pilot)
+
+### TALOS DSH Plugins · DeepSeek Harness 公开插件合集
+
+统一维护面向 DeepSeek Harness 的公开插件、开发规范与发布索引，包含「TALOS 教学画笔（`teaching-pen`）」语音白板插件（支持语音画图、课堂实时转写与多页 Excalidraw 画布）。[插件合集仓库](https://github.com/Hanhan758/talos-dsh-plugins) · [教学画笔子包](https://github.com/Hanhan758/talos-dsh-plugins/tree/main/packages/teaching-pen)
+
+### GitHub Recap Video · 3D 项目年报视频生成 Skill
+
+读取 GitHub 公开贡献数据或本地 JSON，自动生成 3D 项目年度回顾视频、原创卡点配乐与逐镜画面质检报告的 Agent Skill。[项目仓库与用法](https://github.com/Hanhan758/github-recap-video)
 
 ## 技术与交流 / Toolbox & contact
 
