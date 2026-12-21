@@ -58,9 +58,9 @@ irm https://raw.githubusercontent.com/Hanhan758/talosbrain/main/install.ps1 | ie
 
 在 Obsidian 桌面端查看待整理的资料、项目和任务，也可以从同一个工作台进入 AI 对话和「屈原」语音助手。**v0.4.22** 提供 macOS 和 Windows 安装包，源码按个人非商业许可开放。[插件与界面预览](https://github.com/WAINAO-Haaper/talos-plugin) · [下载安装包](https://github.com/WAINAO-Haaper/talos-plugin/releases/latest)
 
-### TALOS Framework · 从一份模板了解方法
+### TALOS Framework · 从一份模板看懂四层协同栈
 
-如果想先看看 TALOS 怎样组织上下文，可以打开基础模板，看看个人偏好、当前目标和项目笔记分别放在哪里。仓库统一收录了 Agent OS 核心宣言与系统关系图、v0.5 中文文稿，解释了背后的设计以及哪些决定应当由人来做。[基础模板](https://github.com/Hanhan758/talos-framework/tree/main/template/minimal-talos) · [Agent OS 理念](https://github.com/Hanhan758/talos-framework/blob/main/docs/agent-os/manifesto.md) · [v0.5 中文文稿](https://github.com/Hanhan758/talos-framework/blob/main/whitepaper/TALOS_Manifesto_v0.5.md) · [框架仓库](https://github.com/Hanhan758/talos-framework)
+如果想先看看 TALOS 怎样组织上下文与多智能体协作，可以打开基础模板，看看个人偏好、当前目标和项目笔记分别放在哪里。仓库统一收录了 Agent OS 核心宣言、系统关系图与最新发布的 **v0.7 正式版文稿**（双向认知对齐与四层协同栈），解释了背后的设计以及哪些决定应当由人来做。[v0.7 中文文稿](https://github.com/Hanhan758/talos-framework/blob/main/whitepaper/TALOS_Manifesto_v0.7.md) · [系统与应用关系](https://github.com/Hanhan758/talos-framework/blob/main/docs/agent-os/system-map.md) · [基础模板](https://github.com/Hanhan758/talos-framework/tree/main/template/minimal-talos) · [框架仓库](https://github.com/Hanhan758/talos-framework)
 
 ### TALOS Orbit · 给 Apple Silicon Mac 做的 AI 时代系统管家
 
